@@ -1,0 +1,96 @@
+
+:root {
+  --bg: #f3f4f6;
+  --card: #ffffff;
+  --text: #111827;
+  --primary: #2563eb;
+  --secondary: #e5e7eb;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  padding: 20px;
+}
+
+/* GRID PRINCIPAL */
+.container {
+  max-width: 1000px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+/* HEADER */
+header {
+  grid-column: 1 / -1;
+}
+
+/* CARD PADRÃO */
+.card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* INPUT */
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  margin-top: 5px;
+}
+
+/* BOTÕES */
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* BOTÃO PRINCIPAL */
+.primary {
+  background: var(--primary);
+  color: #fff;
+}
+
+/* BOTÃO SECUNDÁRIO */
+.secondary {
+  background: var(--secondary);
+}
+
+/* RESULTADO */
+.result {
+  margin-top: 20px;
+}
+
+/* HISTÓRICO */
+.history li {
+  list-style: none;
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+/* HOVER HISTÓRICO */
+.history li:hover {
+  background: #f9fafb;
+}
+
+/* RESPONSIVO */
+@media(max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}

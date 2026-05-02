@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Busca Cep</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Validador de CEP</h1>
+      <p>Consulta de endereço usando ViaCEP</p>
+    </header>
+
+    <section class="card">
+      <form id="cepForm">
+        <label>CEP</label>
+        <input id="cepInput" placeholder="00000-000" maxlength="9" required>
+        <div style="margin-top:10px;">
+          <button class="primary">Buscar</button>
+          <button type="reset" class="secondary">Limpar</button>
+        </div>
+      </form>
+      <div id="result" class="result">
+        Nenhum resultado ainda.
+      </div>
+    </section>
+    <aside class="card">
+      <h2>Histórico</h2>
+      <ul id="historyList" class="history"></ul>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
